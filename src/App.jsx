@@ -9,8 +9,6 @@ import Experience from './components/sections/Experience';
 import Skills from './components/sections/Skills';
 import Methodology from './components/sections/Methodology';
 import Projects from './components/sections/Projects';
-import Artifacts from './components/sections/Artifacts';
-import MaturitySnapshot from './components/sections/MaturitySnapshot';
 import Certifications from './components/sections/Certifications';
 import Contact from './components/sections/Contact';
 
@@ -75,8 +73,6 @@ export default function App() {
         <Skills />
         <Methodology />
         <Projects />
-        <Artifacts />
-        <MaturitySnapshot />
         <Certifications />
         <Contact />
       </main>

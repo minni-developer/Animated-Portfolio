@@ -39,7 +39,7 @@ export function useMagneticCursor(dotRef, auraRef) {
 
     // Use event delegation on document for hover detection
     const onMouseOver = (e) => {
-      if (e.target.closest('a, button, .btn, [data-magnetic], .pillar-intro-card, .artifact-card, .maturity-item')) {
+      if (e.target.closest('a, button, .btn, [data-magnetic], .pillar-intro-card')) {
         auraRef.current?.classList.add('hovering');
       } else {
         auraRef.current?.classList.remove('hovering');

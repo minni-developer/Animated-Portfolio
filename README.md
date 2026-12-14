@@ -30,8 +30,6 @@ All copy and credentials are separated from JSX and styling:
 | Standards & frameworks index (with pillar tags) | `src/data/content.js` → `standards` |
 | 4-step engagement methodology & deliverables | `src/data/content.js` → `methodology` |
 | Case studies & problem/action/result cards | `src/data/content.js` → `projects` |
-| Documentation & audit evidence samples (spec modal) | `src/data/content.js` → `artifacts` |
-| 5-domain compliance maturity capability scorecard | `src/data/content.js` → `maturitySnapshot` |
 | Certifications & continuous learning / communities | `src/data/content.js` → `certifications` & `continuousLearning` |
 | Education | `src/data/content.js` → `education` |
 | Nav pill section links | `src/data/content.js` → `navLinks` |
@@ -50,8 +48,6 @@ All copy and credentials are separated from JSX and styling:
 
 ### 2. New Sections
 - **Methodology Stepper (`Methodology.jsx`)**: An interactive 4-phase horizontal workflow (Scoping & Gap Assessment → Control Architecture & Policies → Operational Rollout & Evidence → Internal Audit & Continuous Assurance) highlighting concrete deliverables.
-- **Documentation & Artifacts Gallery (`Artifacts.jsx`)**: Evidence gallery showcasing realistic work products (Risk Register & Heatmap, Statement of Applicability Matrix, Access Control Policy Template, and PCI DSS v4.0 Checklist) with an "Inspect Spec" modal viewer.
-- **Compliance Maturity Snapshot (`MaturitySnapshot.jsx`)**: An interactive 5-domain capability scorecard displaying operational maturity against external audit verification benchmarks.
 - **Continuous Learning & Affiliations (`Certifications.jsx`)**: Dedicated section for active learning tracks (ISACA, PECB, PCI SSC Guidance).
 
 ### 3. Full Social Presence & Contact
@@ -86,8 +82,6 @@ src/
       Skills.jsx             ← "How I Work" + filterable standards table
       Methodology.jsx        ← 4-phase interactive engagement stepper
       Projects.jsx           ← Filterable case study cards
-      Artifacts.jsx          ← Documentation gallery + spec modal
-      MaturitySnapshot.jsx   ← Interactive 5-domain capability scorecard
       Certifications.jsx     ← Credentials + continuous learning + education
       Contact.jsx            ← Social presence grid + quick message form
   hooks/

@@ -13,51 +13,45 @@
 
 export const profile = {
   name: 'Manahil Sabir',
-  greeting: "Hi, I'm",
+  greeting: "Hi, I'm a",
   title: 'GRC Analyst',
   tagline:
-    'Building information security, quality and risk programs from the ground up — turning “we have no policies yet” into audit-ready.',
-  location: 'Pakistan', // PLACEHOLDER — set your real city if you want it public
-  email: 'manahil.sabir@example.com', // PLACEHOLDER
+    'Building information security, quality and risk programs from the ground up by turning “we have no policies yet” into audit-ready.',
+  location: 'Islamabad,Pakistan', // PLACEHOLDER — set your real city if you want it public
+  email: 'manahilsabir544@gmail.com', // PLACEHOLDER
   linkedin: 'https://www.linkedin.com/in/manahil-sabir', // PLACEHOLDER
-  github: '', // optional — leave blank to hide
-  resumeUrl: '/resume.pdf', // add your real PDF to /public/resume.pdf
+  github: 'https://github.com/minni-developer', // optional — leave blank to hide
+  resumeUrl: '/public/Resume.pdf', // add your real PDF to /public/resume.pdf
   socials: [
     {
       platform: 'Email',
-      url: 'mailto:manahil.sabir@example.com', // PLACEHOLDER
+      url: 'mailto:manahilsabir544@gmail.com', // PLACEHOLDER
       icon: 'mail',
       label: 'Email Manahil',
     },
     {
       platform: 'LinkedIn',
-      url: 'https://www.linkedin.com/in/manahil-sabir', // PLACEHOLDER
+      url: 'https://www.linkedin.com/in/manahil-sabir-0584a8253/', // PLACEHOLDER
       icon: 'linkedin',
       label: 'Connect on LinkedIn',
     },
     {
       platform: 'ISACA Profile',
-      url: 'https://www.isaca.org/credentialing', // PLACEHOLDER — add your member link
+      url: '', // PLACEHOLDER — add your member link
       icon: 'shield',
       label: 'ISACA Member / Certifications',
     },
     {
       platform: 'WhatsApp',
-      url: 'https://wa.me/923000000000', // PLACEHOLDER — replace or leave blank to hide
+      url: '', // PLACEHOLDER — replace or leave blank to hide
       icon: 'whatsapp',
       label: 'Chat on WhatsApp',
     },
     {
       platform: 'GitHub',
-      url: '', // optional — currently blank, filtered out automatically
+      url: 'https://github.com/minni-developer', // optional — currently blank, filtered out automatically
       icon: 'github',
       label: 'GitHub Repositories',
-    },
-    {
-      platform: 'X / Twitter',
-      url: '', // optional — blank, filtered out automatically
-      icon: 'twitter',
-      label: 'Follow on X',
     },
   ],
 };
@@ -90,7 +84,7 @@ export const grcPillars = [
     tagline: 'Control Testing & Defensible Evidence',
     // PLACEHOLDER — 2-3 sentences describing compliance and audit readiness
     description:
-      'Translating PCI DSS, ISO Annex A controls, and C4I requirements into verifiable evidence trails. Running internal audits, closing gap assessments, and validating control effectiveness ahead of external reviews.',
+      'Translating controls requirements into verifiable evidence trails. Running internal audits, closing gap assessments, and validating control effectiveness ahead of external reviews.',
     accent: '#6366F1',
   },
 ];
@@ -101,7 +95,7 @@ export const grcPillars = [
 export const about = {
   heading: 'About',
   paragraphs: [
-    'I’m a GRC Analyst at SKY47, where I own information security, quality and service-management compliance for an organization building its governance function largely from scratch — policies, risk registers, control frameworks, and audit readiness, end to end.',
+    'I’m a GRC Analyst at SKY47, where I own information security compliance for an organization building its governance function largely from scratch.',
     'My work sits at the intersection of ISO management-system standards, PCI DSS, and internal/external audit — translating framework requirements into controls that actually get implemented, not just documented.',
     'I care about GRC that holds up under real audit scrutiny: evidence trails, measurable controls, and programs that survive the transition from “new org” to “mature org.”',
   ],
@@ -128,8 +122,8 @@ export const about = {
       note: 'Evidence-backed controls',
     },
     {
-      value: '2+',
-      numericValue: 2,
+      value: '1+',
+      numericValue: 1,
       suffix: '+',
       label: 'Years in GRC Practice',
       note: 'Zero-to-one implementation',
@@ -144,7 +138,7 @@ export const experience = [
   {
     role: 'GRC Analyst',
     company: 'SKY47',
-    period: '2024 — Present', // PLACEHOLDER dates — set your real start date
+    period: 'January 2026 — Present', // PLACEHOLDER dates — set your real start date
     pillar: 'governance',
     summary:
       'Standing up the organization’s first formal governance, risk and compliance function across information security, quality and service management.',
@@ -154,44 +148,116 @@ export const experience = [
         pillar: 'governance',
       },
       {
-        text: 'Ran internal audits and gap assessments across ISO 9001, ISO/IEC 20000 and PCI DSS to size up compliance debt for a newly formed org.',
+        text: 'Ran internal audits and gap assessments across ISO/IEC 27001, ISO/IEC 27017,ISO/IEC 27018 and PCI DSS to size up compliance debt for a newly formed org.',
         pillar: 'compliance',
       },
       {
-        text: 'Authored and rolled out policies, SOPs and control procedures — the first documented governance layer the company has had.',
+        text: 'Authored and rolled out policies and procedures, the first documented governance layer the company has had.',
         pillar: 'governance',
       },
       {
-        text: 'Established corporate risk register, risk acceptance workflows, and residual risk tracking aligned to ISO/IEC 27005.',
+        text: 'Established risk register, risk acceptance workflows, and residual risk tracking aligned to ISO/IEC 27005.',
         pillar: 'risk',
       },
       {
-        text: 'Coordinated with engineering and operations to close audit findings and track remediation through to evidence sign-off.',
+        text: 'Coordinated with stakeholders and teams to close audit findings and track remediation through to evidence sign-off.',
         pillar: 'compliance',
+      },
+      {
+        text: 'Drafted RFPs for security frameworks, standards compliance, and information security tool onboarding, including evaluation criteria.',
+        pillar: 'governance',
+      },
+      {
+        text: 'Provided information security inputs for Service Level Agreements and Information Security annexures in legal agreements.',
+        pillar: 'compliance',
+      },
+      {
+        text: 'Drove deployment of CyWift to automate GRC workflows, risk tracking, and compliance monitoring.',
+        pillar: 'governance',
       },
     ],
   },
   {
-    role: 'GRC / Compliance Intern', // PLACEHOLDER role
-    company: 'Previous Organization', // PLACEHOLDER — name your actual employer
-    period: '2023 — 2024', // PLACEHOLDER
-    pillar: 'compliance',
-    summary: 'Supported early-stage audit preparation and documentation work.',
+    role: 'Support Operations & QA Specialist',
+    company: 'Quick Up',
+    period: 'May 2025 — January 2026',
+    pillar: 'governance',
+    summary: 'Drove mobile application and vendor portal QA, streamlined live operations, and coordinated cross-functional delivery for local and international food, restaurant, and grocery platforms.',
     bullets: [
       {
-        text: 'Assisted with evidence collection for internal audits and control verification interviews.',
+        text: 'Performed functional testing of mobile applications and vendor portals, validating workflows, identifying defects, and ensuring a seamless user experience.',
         pillar: 'compliance',
       },
       {
-        text: 'Helped map existing technical workflows against ISO 27001 control objectives.',
+        text: 'Tested end-to-end order management workflows across restaurant, food delivery, and grocery platforms serving local and international markets.',
+        pillar: 'compliance',
+      },
+      {
+        text: 'Translated vendor requirements into actionable technical tasks, bridging business needs with cross-functional development and operations teams.',
         pillar: 'governance',
       },
       {
-        text: 'Learned the audit lifecycle from initial gap analysis through corrective action tracking.',
+        text: 'Coordinated with global vendors and stakeholders to resolve operational issues, communicate requirements, and ensure smooth service delivery.',
+        pillar: 'governance',
+      },
+      {
+        text: 'Supported live operations through issue tracking, troubleshooting, and QA coordination to maintain operational continuity and service quality.',
         pillar: 'risk',
       },
     ],
   },
+  {
+    role: 'Cybersecurity Intern',
+    company: 'DevelopersHub.co',
+    period: 'March — April 2025',
+    summary: 'Gained hands-on cybersecurity experience through penetration testing and application security assessments, identifying vulnerabilities and supporting remediation.',
+    bullets: [
+      {
+        text: 'Conducted penetration testing to identify application security vulnerabilities and potential attack vectors.',
+      },
+      {
+        text: 'Assessed application security weaknesses and supported remediation to strengthen overall security posture.',
+      },
+      {
+        text: 'Documented identified vulnerabilities and recommended mitigation measures to improve application security.',
+      },
+    ],
+  },
+  {
+    role: 'Cybersecurity Apprentice',
+    company: 'Ultrasoft Systems',
+    period: 'August - September2024',
+    summary: 'Performed security assessments of WordPress applications, identifying vulnerabilities and developing practical mitigation strategies.',
+    bullets: [
+      {
+        text: 'Conducted security testing of WordPress applications to identify vulnerabilities and potential security weaknesses.',
+      },
+      {
+        text: 'Analyzed identified vulnerabilities and documented findings with recommended remediation strategies.',
+      },
+      {
+        text: 'Contributed to improving application security through vulnerability assessment and mitigation planning.',
+      },
+    ],
+  },
+  {
+    role: 'SQA, SEO & Content Writing Intern',
+    company: 'Icon Pro Solutions',
+    period: 'January — April 2024',
+    summary: 'Combined software quality assurance, website optimization, and content development to improve web application quality and digital visibility.',
+    bullets: [
+      {
+        text: 'Performed manual testing of web applications to validate functionality, visual consistency, and user experience.',
+      },
+      {
+        text: 'Identified, documented, and reported functional and UI defects to support software quality improvements.',
+      },
+      {
+        text: 'Applied SEO techniques and content optimization strategies to improve website visibility and search performance.',
+      },
+    ],
+  },
+
 ];
 
 // ───────────────────────────────────────────────────────────────────────────
@@ -231,7 +297,7 @@ export const standards = [
     name: 'Business Continuity Management',
     pillar: 'risk',
     scope: 'Resilience & BCP',
-    note: 'Business impact analysis (BIA), disaster recovery alignment, and continuity testing.',
+    note: 'Support Business impact analysis (BIA), disaster recovery alignment, and continuity testing.',
   },
   {
     code: 'ISO 9001',
@@ -245,15 +311,15 @@ export const standards = [
     name: 'IT Service Management (ITSM)',
     pillar: 'governance',
     scope: 'Service Operations',
-    note: 'Service delivery controls, incident/change/problem management alignment, and SLA tracking.',
+    note: 'Support Service delivery controls, incident/change/problem management alignment, and SLA tracking.',
   },
-  {
-    code: 'ISO/IEC 42001',
-    name: 'AI Management System',
-    pillar: 'governance',
-    scope: 'AI Governance',
-    note: 'Governance controls for responsible AI usage, data lineage, and model risk management.',
-  },
+  /*   {
+      code: 'ISO/IEC 42001',
+      name: 'AI Management System',
+      pillar: 'governance',
+      scope: 'AI Governance',
+      note: 'Governance controls for responsible AI usage, data lineage, and model risk management.',
+    }, */
   {
     code: 'PCI DSS v4.0',
     name: 'Payment Card Industry Data Security Standard',
@@ -261,13 +327,13 @@ export const standards = [
     scope: 'Cardholder Security',
     note: 'Cardholder data environment (CDE) scoping, network segmentation, and control validation.',
   },
-  {
-    code: 'C4I Audit',
-    name: 'Command, Control, Communications & Intelligence',
-    pillar: 'compliance',
-    scope: 'Mission-Critical Systems',
-    note: 'Audit exposure to C4I environments and rigorous operational control testing.',
-  },
+  /*   {
+      code: 'C4I Audit',
+      name: 'Command, Control, Communications & Intelligence',
+      pillar: 'compliance',
+      scope: 'Mission-Critical Systems',
+      note: 'Audit exposure to C4I environments and rigorous operational control testing.',
+    }, */
 ];
 
 // ───────────────────────────────────────────────────────────────────────────
@@ -303,7 +369,7 @@ export const methodology = {
       pillar: 'compliance',
       timeframe: 'Weeks 8 — 12',
       description:
-        'Integrate controls into existing workflows (Jira, cloud consoles, HR onboarding), establishing automated and repeatable evidence gathering.',
+        'Integrate controls into existing workflows, establishing automated and repeatable evidence gathering.',
       deliverables: ['Risk Treatment Plans', 'Control Implementation Evidence', 'Vendor Risk Baseline'],
     },
     {
@@ -318,178 +384,246 @@ export const methodology = {
   ],
 };
 
-// ───────────────────────────────────────────────────────────────────────────
-// DOCUMENTATION & ARTIFACTS — GRC Evidence Gallery (NEW SECTION)
-// ───────────────────────────────────────────────────────────────────────────
-export const artifacts = {
-  eyebrow: 'GRC Documentation & Artifacts',
-  heading: 'Defensible Work Products',
-  intro:
-    'Sample and sanitized excerpts demonstrating the structure, rigor, and clarity of documentation produced for audit defense.', // PLACEHOLDER
-  items: [
-    {
-      id: 'risk-register',
-      title: 'Enterprise Risk Register & Heatmap',
-      pillar: 'risk',
-      standard: 'ISO/IEC 27005',
-      badge: 'Risk Tooling',
-      summary:
-        'Quantitative risk matrix scoring likelihood, impact, existing controls, and residual risk tolerance.',
-      highlight: 'Identifies 35+ asset-threat pairs with assigned risk owners and mitigation due dates.',
-      format: 'Spreadsheet / GRC Repository',
-      tags: ['Likelihood x Impact', 'Residual Risk', 'Treatment Plans'],
-    },
-    {
-      id: 'soa-matrix',
-      title: 'Statement of Applicability (SoA)',
-      pillar: 'governance',
-      standard: 'ISO/IEC 27001:2022',
-      badge: 'Core ISMS',
-      summary:
-        'Detailed mapping of all 93 Annex A controls with inclusion rationale, implementation status, and mapped policies.',
-      highlight: 'Provides external auditors with an unambiguous roadmap of applicable organizational controls.',
-      format: 'Governance Database',
-      tags: ['Annex A (93 Controls)', 'Inclusion Justification', 'Evidence Pointers'],
-    },
-    {
-      id: 'access-policy',
-      title: 'Access Control & Acceptable Use Policy',
-      pillar: 'governance',
-      standard: 'ISO 27001 / PCI DSS',
-      badge: 'Policy Baseline',
-      summary:
-        'Structured policy document defining MFA enforcement, privileged account reviews, and offboarding SLAs.',
-      highlight: 'Engineered with enforceable guidelines rather than ambiguous generic statements.',
-      format: 'Policy Framework (Markdown / Confluence)',
-      tags: ['RBAC', 'MFA Enforced', 'Quarterly Access Reviews'],
-    },
-    {
-      id: 'pci-checklist',
-      title: 'PCI DSS v4.0 Control Validation Checklist',
-      pillar: 'compliance',
-      standard: 'PCI DSS v4.0',
-      badge: 'Audit Readiness',
-      summary:
-        'Rigorous testing script verifying cardholder encryption, firewall configuration reviews, and vulnerability scanning cadences.',
-      highlight: 'Streamlines pre-assessment readiness to prevent surprises during QSA evaluation.',
-      format: 'Audit Workpaper',
-      tags: ['Requirement 1-12', 'Evidence Sampling', 'Compensating Controls'],
-    },
-  ],
-};
 
-// ───────────────────────────────────────────────────────────────────────────
-// COMPLIANCE MATURITY SNAPSHOT — Interactive Domain Overview (NEW SECTION)
-// ───────────────────────────────────────────────────────────────────────────
-export const maturitySnapshot = {
-  eyebrow: 'Maturity Snapshot',
-  heading: 'GRC Program Capabilities',
-  intro:
-    'Self-rated capability snapshot across five core security and governance domains, reflecting progress toward structured maturity.', // PLACEHOLDER
-  domains: [
-    {
-      domain: 'Information Security Governance',
-      level: 4,
-      maxLevel: 5,
-      levelLabel: 'Managed & Measured',
-      pillar: 'governance',
-      summary: 'Executive committee, formal ISMS scope, ratified policies, and regular management reviews.',
-    },
-    {
-      domain: 'Risk Assessment & Treatment',
-      level: 4,
-      maxLevel: 5,
-      levelLabel: 'Systematic',
-      pillar: 'risk',
-      summary: 'ISO 27005 methodology, living risk register, calibrated impact scales, and owner accountability.',
-    },
-    {
-      domain: 'Audit Readiness & Evidence Trails',
-      level: 4,
-      maxLevel: 5,
-      levelLabel: 'Defensible',
-      pillar: 'compliance',
-      summary: 'Centralized evidence repositories, traceable sampling methods, and pre-audit dry runs.',
-    },
-    {
-      domain: 'Business Continuity & Resilience',
-      level: 3,
-      maxLevel: 5,
-      levelLabel: 'Defined',
-      pillar: 'risk',
-      summary: 'Business impact analyses mapped, continuity plans documented, scheduled for annual drill testing.',
-    },
-    {
-      domain: 'Third-Party / Vendor Risk',
-      level: 3,
-      maxLevel: 5,
-      levelLabel: 'Defined',
-      pillar: 'governance',
-      summary: 'Vendor intake questionnaire, critical supplier categorization, and annual SOC 2/ISO reviews.',
-    },
-  ],
-};
 
 // ───────────────────────────────────────────────────────────────────────────
 // PROJECTS / CASE STUDIES — tagged with GRC Pillars
 // ───────────────────────────────────────────────────────────────────────────
 export const projects = [
   // PLACEHOLDER — sample case studies shaped around zero-to-one GRC work
+
+  /*   {
+      title: 'AI Governance Groundwork',
+      tag: 'ISO/IEC 42001',
+      pillar: 'governance',
+      problem:
+        'Teams began adopting AI tools with no governance layer around proprietary data privacy, model risk, or oversight.',
+      action:
+        'Drafted an initial AI usage policy, data boundary guidelines, and risk-assessment template aligned to ISO/IEC 42001.',
+      result:
+        'Gave executive leadership a lightweight governance baseline before AI tooling scaled further across engineering.',
+    }, */
+
   {
-    title: 'Building an ISMS from Zero',
-    tag: 'ISO/IEC 27001',
+    id: 'isms-implementation',
+    title: 'Enterprise ISMS Implementation & Certification Readiness',
     pillar: 'governance',
-    problem:
-      'SKY47 had no formal information security program — no policies, no risk register, no defined scope for certification.',
-    action:
-      'Defined ISMS scope, ran an organization-wide risk assessment against ISO/IEC 27005, and drafted the full policy set plus Statement of Applicability.',
-    result:
-      'Delivered a certification-ready ISMS structure with 100% of Annex A controls assessed and technical owners assigned.', // PLACEHOLDER metric
+    standard: 'ISO/IEC 27001:2022',
+    badge: 'ISMS Implementation',
+    summary:
+      'Contributed to the establishment and implementation of an organization-wide Information Security Management System across Head Office and Data Center operations, covering documentation, risk management, control ownership, and audit coordination.',
+    highlight:
+      'Tracked 106 ISMS documentation requirements, with 66 marked ready at the reported progress snapshot. Supported Stage 1 and Stage 2 certification audit activities.',
+    format: 'Enterprise Compliance Initiative',
+    tags: [
+      'ISMS Documentation',
+      'Risk Register',
+      'Statement of Applicability',
+      'Control Implementation',
+      'Certification Readiness',
+    ],
   },
+
   {
-    title: 'Enterprise Risk Assessment & Treatment Matrix',
-    tag: 'ISO/IEC 27005 · ISO 22301',
+    id: 'cywift-deployment',
+    title: 'Enterprise GRC Platform Deployment – CyWift',
+    pillar: 'technology',
+    standard: 'GRC Governance & Automation',
+    badge: 'Platform Deployment',
+    summary:
+      'Contributed to the selection and enterprise deployment of CyWift as a centralized GRC platform. Coordinated vendor engagement, infrastructure requirements, architecture review inputs, implementation dependencies, and internal stakeholder requirements.',
+    highlight:
+      'Supported the transition from procurement to production deployment planning, including ARB engagement, HLD/LLD requirements, VM provisioning, and vendor connectivity coordination.',
+    format: 'Technology Implementation Initiative',
+    tags: [
+      'GRC Automation',
+      'Vendor Coordination',
+      'Architecture Review',
+      'HLD / LLD',
+      'Infrastructure Requirements',
+    ],
+  },
+
+  {
+    id: 'pci-dss-readiness',
+    title: 'PCI DSS v4.0 Compliance Readiness',
+    pillar: 'compliance',
+    standard: 'PCI DSS v4.0',
+    badge: 'Compliance Readiness',
+    summary:
+      'Contributed to PCI DSS readiness activities through requirement identification and coordination across infrastructure, network, security, and governance functions. Focus areas included CDE scoping, asset inventory, network segmentation, data flow documentation, public IP identification, and third-party service provider requirements.',
+    highlight:
+      'Helped translate PCI DSS requirements into actionable technical and governance dependencies, including ASV scanning, evidence requirements, and security policy considerations.',
+    format: 'Compliance Readiness Initiative',
+    tags: [
+      'CDE Scoping',
+      'Network Segmentation',
+      'Asset Inventory',
+      'TPSP Governance',
+      'ASV Scanning',
+    ],
+  },
+
+  {
+    id: 'security-awareness',
+    title: 'Enterprise Information Security Awareness Program',
+    pillar: 'awareness',
+    standard: 'ISO/IEC 27001 | Security Awareness',
+    badge: 'Security Culture',
+    summary:
+      'Developed and delivered information security awareness communications and employee engagement activities addressing organizational security risks, secure workplace practices, phishing awareness, approved software, VPN usage, AI security, Shadow IT, and incident reporting.',
+    highlight:
+      'Produced 28 security advisories, delivered 2 awareness sessions, conducted 1 new-employee orientation, and organized 2 security knowledge assessment quizzes.',
+    format: 'Awareness & Engagement Program',
+    tags: [
+      'Security Advisories',
+      'Employee Awareness',
+      'Phishing Awareness',
+      'Security Orientation',
+      'Knowledge Assessment',
+    ],
+  },
+
+  {
+    id: 'kaspersky-asap',
+    title: 'Kaspersky ASAP Security Awareness Platform Initiative',
+    pillar: 'awareness',
+    standard: 'Kaspersky Automated Security Awareness Platform',
+    badge: 'Security Awareness Technology',
+    summary:
+      'Contributed to the Kaspersky ASAP initiative, supporting discussions around platform licensing, Active Directory synchronization across cloud and on-premises environments, and deployment requirements for organizational security awareness.',
+    highlight:
+      'Supported platform planning involving 130 licenses, with integration considerations for cloud and on-premises Active Directory environments.',
+    format: 'Security Platform Implementation Initiative',
+    tags: [
+      'Kaspersky ASAP',
+      'Security Awareness',
+      'License Planning',
+      'Active Directory',
+      'Platform Integration',
+    ],
+  },
+
+  {
+    id: 'third-party-governance',
+    title: 'Third-Party Information Security & Contractual Governance',
     pillar: 'risk',
-    problem:
-      'Risk decisions were made ad-hoc with no standardized likelihood-impact criteria or central risk register.',
-    action:
-      'Formulated an ISO 27005-compliant quantitative risk scoring methodology, conducted workshops across 6 departments, and cataloged residual risks.',
-    result:
-      'Created the organization’s foundational Risk Register tracking 40+ threat scenarios with agreed treatment budgets.', // PLACEHOLDER metric
+    standard: 'Third-Party Risk Management',
+    badge: 'Vendor Governance',
+    summary:
+      'Contributed information security requirements to legal agreements, vendor engagements, and procurement activities. Worked on security clauses and IS annexures while coordinating with Legal, Supply Chain, and relevant business stakeholders.',
+    highlight:
+      'Integrated information security considerations into contractual documentation and vendor engagement processes through security annexure and agreement review contributions.',
+    format: 'Contractual Security Governance',
+    tags: [
+      'Third-Party Risk',
+      'Security Clauses',
+      'IS Annexures',
+      'Legal Coordination',
+      'Vendor Requirements',
+    ],
   },
+
   {
-    title: 'PCI DSS Readiness & Gap Remediation',
-    tag: 'PCI DSS v4.0',
-    pillar: 'compliance',
-    problem:
-      'Payment-handling workflows had never been scoped against PCI DSS, creating undefined compliance exposure.',
-    action:
-      'Mapped the cardholder data environment, ran a gap assessment against all 12 PCI DSS requirements, and prioritized technical remediation by risk.',
-    result:
-      'Reduced open PCI gaps by an estimated 60% within one quarter and produced a remediation roadmap leadership could track.', // PLACEHOLDER metric
-  },
-  {
-    title: 'First Formal Internal Audit Cycle',
-    tag: 'ISO 9001 · ISO/IEC 20000',
-    pillar: 'compliance',
-    problem:
-      'No internal audit function existed to test whether documented procedures were actually operationalized by teams.',
-    action:
-      'Designed an internal audit charter, scope schedule, and evidence checklists covering QMS and ITSM processes, then executed the audit cycle end to end.',
-    result:
-      'Surfaced and tracked corrective actions for every major non-conformance found, closing out the cycle ahead of the external audit.',
-  },
-  {
-    title: 'AI Governance Groundwork',
-    tag: 'ISO/IEC 42001',
+    id: 'security-assessment-rfps',
+    title: 'Information Security Assessment & Compliance RFP Contributions',
     pillar: 'governance',
-    problem:
-      'Teams began adopting AI tools with no governance layer around proprietary data privacy, model risk, or oversight.',
-    action:
-      'Drafted an initial AI usage policy, data boundary guidelines, and risk-assessment template aligned to ISO/IEC 42001.',
-    result:
-      'Gave executive leadership a lightweight governance baseline before AI tooling scaled further across engineering.',
+    standard: 'Security Assessment & Compliance Frameworks',
+    badge: 'Procurement Governance',
+    summary:
+      'Contributed to the preparation of RFP requirements for CMMI security assessment, compliance framework and standards alignment, and information security solution onboarding.',
+    highlight:
+      'Supported the translation of information security and compliance requirements into procurement and vendor evaluation documentation.',
+    format: 'RFP & Technical Requirements',
+    tags: [
+      'CMMI Security Assessment',
+      'Compliance Frameworks',
+      'Security Solutions',
+      'RFP Development',
+      'Vendor Evaluation',
+    ],
   },
+
+  {
+    id: 'isms-internal-audit',
+    title: 'ISMS Internal Audit & Departmental Compliance Coordination',
+    pillar: 'assurance',
+    standard: 'ISO/IEC 27001:2022',
+    badge: 'Audit & Assurance',
+    summary:
+      'Supported internal ISMS audit activities and departmental follow-ups across Technology, Administration, HR, and other organizational functions. Coordinated evidence and reviewed observations relating to access management, asset management, logging, visitor management, employee awareness, and employee termination.',
+    highlight:
+      'Supported identification and follow-up of departmental control gaps, evidence requirements, and corrective action responsibilities.',
+    format: 'Internal Audit & Compliance Assessment',
+    tags: [
+      'Internal Audit',
+      'Evidence Collection',
+      'Control Assessment',
+      'Nonconformity Follow-up',
+      'Corrective Actions',
+    ],
+  },
+
+  {
+    id: 'departmental-risk-assessments',
+    title: 'Departmental Information Security Risk Assessment',
+    pillar: 'risk',
+    standard: 'ISO/IEC 27005',
+    badge: 'Risk Management',
+    summary:
+      'Contributed to information security risk management activities through departmental coordination, risk identification, risk register inputs, and follow-up on treatment requirements across organizational functions.',
+    highlight:
+      'Supported the integration of departmental risk considerations into the broader ISMS risk management and compliance activities.',
+    format: 'Risk Assessment & Coordination',
+    tags: [
+      'ISO 27005',
+      'Risk Identification',
+      'Risk Register',
+      'Risk Treatment',
+      'Departmental Coordination',
+    ],
+  },
+
+  {
+    id: 'application-security-testing',
+    title: 'Web Application Security Testing & Vulnerability Assessment',
+    pillar: 'security',
+    standard: 'Web Application Security',
+    badge: 'Technical Security',
+    summary:
+      'Conducted web application security testing during cybersecurity internships at DevelopersHub.co and Ultrasoft Systems, including penetration testing and security assessments of WordPress applications to identify vulnerabilities and evaluate mitigation approaches.',
+    highlight:
+      'Gained practical experience in penetration testing, vulnerability identification, and remediation-oriented application security assessments.',
+    format: 'Application Security Assessment',
+    tags: [
+      'Penetration Testing',
+      'Web Application Security',
+      'WordPress Security',
+      'Vulnerability Assessment',
+      'Remediation',
+    ],
+  },
+
+  {
+  id: 'android-vulnerability-research',
+  title: 'Android Application Vulnerability Research',
+  pillar: 'risk',
+  standard: 'Mobile Application Security',
+  badge: 'Final Year Research Project',
+  summary:
+    'Conducted academic research into Android application vulnerabilities, exploring reverse engineering techniques and machine learning approaches to investigate potential security weaknesses in mobile applications.',
+  highlight:
+    'Combined mobile application security research with reverse engineering and machine learning, developing practical insight into Android application analysis and vulnerability research.',
+  format: 'Undergraduate Research Project',
+  tags: [
+    'Android Security',
+    'Reverse Engineering',
+    'Machine Learning',
+    'Mobile Application Security',
+    'Vulnerability Research',
+  ],
+},
+
 ];
 
 // ───────────────────────────────────────────────────────────────────────────
@@ -498,36 +632,52 @@ export const projects = [
 export const certifications = [
   // PLACEHOLDER — sample certifications; replace with actual credentials
   {
-    name: 'ISO/IEC 27001:2022 Lead Auditor',
-    issuer: 'PECB', // PLACEHOLDER issuer
-    year: '2024',
+    name: 'Certified Ethical Hacker (CEH)',
+    issuer: 'EC-Council',
+    year: '2026',
     status: 'Certified',
-    pillar: 'governance',
-    id: 'PECB-27001-LA',
-  },
-  {
-    name: 'ISO 9001:2015 Internal Auditor',
-    issuer: 'TÜV Rheinland', // PLACEHOLDER issuer
-    year: '2024',
-    status: 'Certified',
-    pillar: 'governance',
-    id: 'TUV-9001-IA',
-  },
-  {
-    name: 'PCI DSS Foundations',
-    issuer: 'PCI Security Standards Council', // PLACEHOLDER issuer
-    year: '2025',
-    status: 'In Progress',
-    pillar: 'compliance',
-    id: 'PCI-FND',
-  },
-  {
-    name: 'Certified in Risk and Information Systems Control (CRISC)',
-    issuer: 'ISACA',
-    year: '2025',
-    status: 'In Progress',
     pillar: 'risk',
-    id: 'ISACA-CRISC',
+    id: 'ECCOUNCIL-CEH',
+  },
+  {
+    name: 'Certified in Cybersecurity (CC)',
+    issuer: 'ISC2',
+    year: '2026',
+    status: 'Certified',
+    pillar: 'governance',
+    id: 'ISC2-CC',
+  },
+  {
+    name: 'Google Cybersecurity Specialization',
+    issuer: 'Google / Coursera',
+    year: '—',
+    status: 'Completed',
+    pillar: 'risk',
+    id: 'GOOGLE-CYBERSECURITY',
+  },
+  {
+    name: 'Ethical Hacking Essentials (EHE)',
+    issuer: 'EC-Council / Coursera',
+    year: '—',
+    status: 'Completed',
+    pillar: 'risk',
+    id: 'ECCOUNCIL-EHE',
+  },
+  {
+    name: 'Internet of Things',
+    issuer: 'NAVTTC',
+    year: '—',
+    status: 'Completed',
+    pillar: 'compliance',
+    id: 'NAVTTC-IOT',
+  },
+  {
+    name: 'WordPress Security',
+    issuer: 'Udemy',
+    year: '—',
+    status: 'Completed',
+    pillar: 'risk',
+    id: 'UDEMY-WORDPRESS-SECURITY',
   },
 ];
 
@@ -538,11 +688,11 @@ export const continuousLearning = [
     type: 'Professional Community',
     details: 'Active participation in local ISACA chapter sessions on cyber risk quantification and AI security.',
   },
-  {
-    title: 'ISO/IEC 42001 AI Auditor Curriculum',
-    type: 'Self-Study & Training',
-    details: 'Tracking international AI management standards, model validation principles, and data provenance.',
-  },
+  /*   {
+      title: 'ISO/IEC 42001 AI Auditor Curriculum',
+      type: 'Self-Study & Training',
+      details: 'Tracking international AI management standards, model validation principles, and data provenance.',
+    }, */
   {
     title: 'PCI SSC Guidance on v4.0 Multi-Factor Authentication',
     type: 'Industry Research',
@@ -556,9 +706,9 @@ export const continuousLearning = [
 export const education = [
   {
     degree: 'BS, Software Engineering',
-    school: 'Your University', // PLACEHOLDER — add your real university name
+    school: 'Balochistan University of Information Technology, Engineering and Management Sciences', // PLACEHOLDER — add your real university name
     period: '2020 — 2024', // PLACEHOLDER
-    note: 'Coursework spanning software development, systems design and information security fundamentals.',
+    note: 'Graduated with a CGPA of 3.50/4.00. Academic foundation in software development, systems analysis and design, database management, computer networks, software quality assurance, and information security. Developed a solid understanding of how software and technology systems are designed, developed, and secured, forming the technical foundation for my work in cybersecurity.',
   },
 ];
 
@@ -568,7 +718,7 @@ export const education = [
 export const skillGroups = [
   {
     category: 'Frameworks & Standards',
-    items: ['ISO/IEC 27001', 'ISO/IEC 27005', 'ISO 9001', 'ISO/IEC 20000', 'PCI DSS', 'ISO/IEC 42001', 'ISO 22301'],
+    items: ['ISO/IEC 27001', 'ISO/IEC 27005', 'ISO 9001', 'ISO/IEC 20000', 'PCI DSS', 'ISO 22301'],
   },
   {
     category: 'GRC Practice',
@@ -576,7 +726,7 @@ export const skillGroups = [
   },
   {
     category: 'Tools & Platforms', // PLACEHOLDER — swap in the tools you actually use
-    items: ['Excel / Risk Registers', 'SharePoint', 'Jira / Confluence', 'Google Workspace', 'ServiceNow (Overview)'],
+    items: ['Google Workspace', 'Microsoft 365', 'SharePoint', 'ServiceNow', 'Cywift', 'Kaspersky ASAP'],
   },
 ];
 
@@ -587,8 +737,6 @@ export const navLinks = [
   { id: 'skills', label: 'Pillars & Standards' },
   { id: 'methodology', label: 'Methodology' },
   { id: 'projects', label: 'Projects' },
-  { id: 'artifacts', label: 'Artifacts' },
-  { id: 'maturity', label: 'Maturity' },
   { id: 'certifications', label: 'Certifications' },
   { id: 'contact', label: 'Contact' },
 ];

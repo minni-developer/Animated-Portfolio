@@ -10,7 +10,7 @@ export default function Certifications() {
   return (
     <section className="section section-alt reveal-on-scroll" id="certifications">
       <div className="section-inner">
-        <p className="section-eyebrow">08 — Certifications &amp; Credentials</p>
+        <p className="section-eyebrow">06 — Certifications &amp; Credentials</p>
 
         {/* ── Certifications Grid ── */}
         <div className="cert-grid">
@@ -20,9 +20,8 @@ export default function Certifications() {
                 <h4>{c.name}</h4>
                 <div className="cert-badges-wrap">
                   <span
-                    className={`badge ${
-                      c.status === 'Certified' ? 'badge-solid' : 'badge-outline'
-                    }`}
+                    className={`badge ${c.status === 'Certified' ? 'badge-solid' : 'badge-outline'
+                      }`}
                   >
                     {c.status}
                   </span>

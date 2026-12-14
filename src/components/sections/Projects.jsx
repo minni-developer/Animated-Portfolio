@@ -43,31 +43,71 @@ export default function Projects() {
         </div>
 
         <div className="project-grid filter-animated" key={activePillar}>
-          {filteredProjects.map((p) => (
-            <article className="project-card" key={p.title}>
-              <div className="project-card-top">
-                <span className="project-tag">{p.tag}</span>
-                <PillarBadge pillar={p.pillar} size="small" />
-              </div>
+          {filteredProjects.map((p) =>
+            p.problem ? (
+              <article className="project-card" key={p.id || p.title}>
+                <div className="project-card-top">
+                  <span className="project-tag">{p.tag}</span>
+                  <PillarBadge pillar={p.pillar} size="small" />
+                </div>
 
-              <h3>{p.title}</h3>
+                <h3>{p.title}</h3>
 
-              <dl className="project-details">
-                <div className="project-detail-row">
-                  <dt>Problem</dt>
-                  <dd>{p.problem}</dd>
+                <dl className="project-details">
+                  <div className="project-detail-row">
+                    <dt>Problem</dt>
+                    <dd>{p.problem}</dd>
+                  </div>
+                  <div className="project-detail-row">
+                    <dt>Action</dt>
+                    <dd>{p.action}</dd>
+                  </div>
+                  <div className="project-detail-row project-result-row">
+                    <dt>Result</dt>
+                    <dd className="project-result-text">{p.result}</dd>
+                  </div>
+                </dl>
+              </article>
+            ) : (
+              <article className="project-card" key={p.id || p.title}>
+                <div className="project-card-top">
+                  <span className="project-badge">{p.badge}</span>
+                  <PillarBadge pillar={p.pillar} size="small" />
                 </div>
-                <div className="project-detail-row">
-                  <dt>Action</dt>
-                  <dd>{p.action}</dd>
-                </div>
-                <div className="project-detail-row project-result-row">
-                  <dt>Result</dt>
-                  <dd className="project-result-text">{p.result}</dd>
-                </div>
-              </dl>
-            </article>
-          ))}
+
+                <h3>{p.title}</h3>
+
+                <p className="project-meta">
+                  <span className="project-standard">{p.standard}</span>
+                  {p.format && (
+                    <>
+                      <span className="project-meta-sep" aria-hidden="true">·</span>
+                      <span className="project-format">{p.format}</span>
+                    </>
+                  )}
+                </p>
+
+                <p className="project-summary">{p.summary}</p>
+
+                {p.highlight && (
+                  <div className="project-highlight-box">
+                    <span className="project-highlight-label">Outcome &amp; Scope:</span>
+                    <p>{p.highlight}</p>
+                  </div>
+                )}
+
+                {p.tags?.length > 0 && (
+                  <div className="project-tags">
+                    {p.tags.map((tag) => (
+                      <span className="project-tag-pill" key={tag}>
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+                )}
+              </article>
+            )
+          )}
         </div>
       </div>
     </section>
