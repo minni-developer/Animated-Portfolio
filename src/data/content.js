@@ -21,7 +21,7 @@ export const profile = {
   email: 'manahilsabir544@gmail.com', // PLACEHOLDER
   linkedin: 'https://www.linkedin.com/in/manahil-sabir', // PLACEHOLDER
   github: 'https://github.com/minni-developer', // optional — leave blank to hide
-  resumeUrl: '/public/Resume.pdf', // add your real PDF to /public/resume.pdf
+  resumeUrl: `${import.meta.env.BASE_URL}Resume.pdf`, // add your real PDF to /public/Resume.pdf
   socials: [
     {
       platform: 'Email',
@@ -604,26 +604,6 @@ export const projects = [
     ],
   },
 
-  {
-  id: 'android-vulnerability-research',
-  title: 'Android Application Vulnerability Research',
-  pillar: 'risk',
-  standard: 'Mobile Application Security',
-  badge: 'Final Year Research Project',
-  summary:
-    'Conducted academic research into Android application vulnerabilities, exploring reverse engineering techniques and machine learning approaches to investigate potential security weaknesses in mobile applications.',
-  highlight:
-    'Combined mobile application security research with reverse engineering and machine learning, developing practical insight into Android application analysis and vulnerability research.',
-  format: 'Undergraduate Research Project',
-  tags: [
-    'Android Security',
-    'Reverse Engineering',
-    'Machine Learning',
-    'Mobile Application Security',
-    'Vulnerability Research',
-  ],
-},
-
 ];
 
 // ───────────────────────────────────────────────────────────────────────────
@@ -708,7 +688,7 @@ export const education = [
     degree: 'BS, Software Engineering',
     school: 'Balochistan University of Information Technology, Engineering and Management Sciences', // PLACEHOLDER — add your real university name
     period: '2020 — 2024', // PLACEHOLDER
-    note: 'Graduated with a CGPA of 3.50/4.00. Academic foundation in software development, systems analysis and design, database management, computer networks, software quality assurance, and information security. Developed a solid understanding of how software and technology systems are designed, developed, and secured, forming the technical foundation for my work in cybersecurity.',
+    note: 'Coursework spanning software development, systems design and information security fundamentals.',
   },
 ];
 
